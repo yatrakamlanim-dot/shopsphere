@@ -1,0 +1,77 @@
+:root {
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  color: #172033;
+  background: #f7f8fc;
+  font-synthesis: none;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+header {
+  height: 72px;
+  display: grid;
+  grid-template-columns: 180px minmax(180px, 620px) auto;
+  align-items: center;
+  gap: 24px;
+  padding: 0 5vw;
+  background: white;
+  border-bottom: 1px solid #e8eaf2;
+}
+.brand { color: #172033; text-decoration: none; font-size: 22px; }
+.brand strong { color: #5b5bd6; }
+.search {
+  width: 100%;
+  border: 1px solid #dfe3ef;
+  border-radius: 10px;
+  padding: 12px 16px;
+  background: #f8f9fc;
+}
+nav { display: flex; gap: 24px; }
+nav a { color: #4c5570; text-decoration: none; }
+.hero {
+  max-width: 1160px;
+  margin: 32px auto 20px;
+  padding: 48px;
+  border-radius: 24px;
+  color: white;
+  background: linear-gradient(135deg, #6263d9, #393b93);
+}
+.hero h1 { margin: 8px 0; font-size: clamp(32px, 5vw, 56px); }
+.hero p { max-width: 620px; }
+.eyebrow { text-transform: uppercase; letter-spacing: 0.14em; font-size: 12px; }
+.catalog {
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 20px 0 64px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+.product-card {
+  overflow: hidden;
+  border: 1px solid #e8eaf2;
+  border-radius: 16px;
+  background: white;
+}
+.product-art {
+  height: 150px;
+  display: grid;
+  place-items: center;
+  color: #6263d9;
+  font-size: 48px;
+  font-weight: 800;
+  background: #eef0ff;
+}
+.product-info { padding: 18px; }
+.product-info h2 { margin: 4px 0 8px; font-size: 18px; }
+.product-info p { color: #69718a; font-size: 14px; }
+.product-info .category { color: #6263d9; text-transform: uppercase; font-size: 11px; }
+.product-meta { display: flex; justify-content: space-between; align-items: center; }
+.empty { grid-column: 1 / -1; text-align: center; color: #69718a; }
+@media (max-width: 700px) {
+  header { grid-template-columns: 1fr auto; height: auto; padding: 16px 20px; }
+  .search { grid-row: 2; grid-column: 1 / -1; }
+  .hero { margin: 20px; padding: 32px 24px; }
+  .catalog { padding: 0 20px 40px; }
+  nav { gap: 12px; }
+}
